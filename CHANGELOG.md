@@ -7,6 +7,10 @@ Versions 1.3.6 and 1.3.8 were built but never released. ·
 
 ## English
 
+### 1.5.2 — 2026-12-26
+
+- Fixed fullscreen video state remaining after closing a tab.
+
 ### 1.5.1 — 2026-11-12
 
 - You can keep up to 99 tabs open, up from 12. A tab you are not using holds only its address until you open it again, so Hush opens as quickly with many tabs as with a few.
@@ -148,6 +152,10 @@ Versions 1.3.6 and 1.3.8 were built but never released. ·
 - The privacy policy says so; you'll see a one-time notice of the change.
 
 ## 한국어
+
+### 1.5.2 — 2026-12-26
+
+- 탭을 닫은 뒤에도 전체화면 동영상 상태가 남아 있던 문제를 수정했습니다.
 
 ### 1.5.1 — 2026-11-12
 
