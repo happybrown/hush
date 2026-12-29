@@ -7,6 +7,10 @@ Versions 1.3.6 and 1.3.8 were built but never released. ·
 
 ## English
 
+### 1.5.3 — 2026-12-29
+
+- App link gateways (such as OneLink) now open their app at the link's destination instead of landing on a store page and then the app's home screen. Content sites such as YouTube still stay in Hush.
+
 ### 1.5.2 — 2026-12-26
 
 - Fixed fullscreen video state remaining after closing a tab.
@@ -152,6 +156,10 @@ Versions 1.3.6 and 1.3.8 were built but never released. ·
 - The privacy policy says so; you'll see a one-time notice of the change.
 
 ## 한국어
+
+### 1.5.3 — 2026-12-29
+
+- OneLink 같은 앱 링크 게이트웨이가 스토어 페이지를 거쳐 앱 첫 화면으로 떨어지지 않고, 링크가 가리키는 화면으로 앱을 바로 엽니다. 유튜브 같은 콘텐츠 사이트는 지금처럼 Hush 안에서 열립니다.
 
 ### 1.5.2 — 2026-12-26
 
