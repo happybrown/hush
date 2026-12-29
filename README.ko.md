@@ -9,7 +9,7 @@
 
 ## 내려받기
 
-**[Hush 1.5.3](releases/1.5.3/Hush-1.5.3.apk)** · 3.5 MB · Android 7.0 이상 · [새로운 점](CHANGELOG.md) ·
+**[Hush 1.5.4](releases/1.5.4/Hush-1.5.4.apk)** · 3.5 MB · Android 7.0 이상 · [새로운 점](CHANGELOG.md) ·
 [이전 버전](releases)
 
 1. 휴대전화에서 APK를 내려받아 엽니다.
@@ -37,12 +37,12 @@
 
 모든 버전은 같은 키로 서명됩니다. Android는 다른 키로 서명된 업데이트를 거부합니다.
 
-- APK SHA-256: `7bad4bc8e8a9e9e9372338ce50c0b18e302682d71d972a5e0a4bb72267bd80bd`
+- APK SHA-256: `58e264ec5fa7cbfe007c74b78ab742ce3a2428781162aa1d4296c2506197931f`
 - 서명 인증서 SHA-256: `00:37:AE:C5:11:EF:6B:A7:37:50:6D:24:BD:AC:64:54:04:EE:37:1E:F1:F1:4D:F2:4A:FC:B6:5F:D3:67:8E:52`
 
 ```sh
-shasum -a 256 Hush-1.5.3.apk
-apksigner verify --print-certs Hush-1.5.3.apk
+shasum -a 256 Hush-1.5.4.apk
+apksigner verify --print-certs Hush-1.5.4.apk
 ```
 
 </details>

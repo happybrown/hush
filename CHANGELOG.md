@@ -7,6 +7,10 @@ Versions 1.3.6 and 1.3.8 were built but never released. ·
 
 ## English
 
+### 1.5.4 — 2026-12-29
+
+- Fixed a page's store fallback timer throwing the Play Store over an app that had already opened from its link (seen with Toss shopping links opening to a fingerprint prompt, then the store).
+
 ### 1.5.3 — 2026-12-29
 
 - App link gateways (such as OneLink) now open their app at the link's destination instead of landing on a store page and then the app's home screen. Content sites such as YouTube still stay in Hush.
@@ -156,6 +160,10 @@ Versions 1.3.6 and 1.3.8 were built but never released. ·
 - The privacy policy says so; you'll see a one-time notice of the change.
 
 ## 한국어
+
+### 1.5.4 — 2026-12-29
+
+- 링크로 앱이 이미 열린 뒤에도 페이지의 스토어 폴백 타이머가 Play Store를 그 위에 띄우던 문제를 수정했습니다(토스쇼핑 링크에서 지문 인식 화면 뒤에 스토어가 뜨던 현상).
 
 ### 1.5.3 — 2026-12-29
 
